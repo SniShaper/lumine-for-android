@@ -677,7 +677,7 @@ func genDoHDialFuncFor(dohURL string) (func(ctx context.Context, network, addres
 			selectedHost = policyHost
 		}
 		switch {
-		case selectedHost == "self":
+		case selectedHost == "self", selectedHost == "", selectedHost == unsetString:
 		case strings.HasPrefix(selectedHost, ipPoolTagPrefix):
 			if host, err = getFromIPPool(selectedHost[1:]); err != nil {
 				return nil, err

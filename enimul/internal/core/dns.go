@@ -206,11 +206,16 @@ func setDNS(c DNSConfig) error {
 			}
 			transport := http.DefaultTransport.(*http.Transport).Clone()
 			if c.DoHSocks5Addr == "" {
-				dial, err := genDoHDialFuncFor(ep)
-				if err != nil {
-					return E.WithStr("generate DoH dial function", err)
+				// Resolve each endpoint only when it is attempted: a broken backup
+				// must not prevent the primary from starting, and can recover later.
+				endpointURL := ep
+				transport.DialContext = func(ctx context.Context, network, address string) (net.Conn, error) {
+					dial, err := genDoHDialFuncFor(endpointURL)
+					if err != nil {
+						return nil, E.WithStr("generate DoH dial function", err)
+					}
+					return dial(ctx, network, address)
 				}
-				transport.DialContext = dial
 			} else {
 				dialer, err := proxy.SOCKS5("tcp", c.DoHSocks5Addr, nil, proxy.Direct)
 				if err != nil {

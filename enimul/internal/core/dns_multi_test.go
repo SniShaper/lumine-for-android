@@ -65,3 +65,17 @@ func TestExchangeMsgRotatesToHealthyEndpoint(t *testing.T) {
 		t.Fatalf("sticky index moved after success: got %d", dnsExchangeIdx.Load())
 	}
 }
+
+func TestHijackedDNSUsesFailover(t *testing.T) {
+	withFakeIPFixtures(t)
+	withDNSExchanges(t, []func(*dns.Msg) (*dns.Msg, error){stubExchange(0, errors.New("down")), stubExchange(dns.RcodeSuccess, nil)})
+	dnsExchangeIdx.Store(0)
+	msg := new(dns.Msg)
+	msg.SetQuestion("plain.example.", dns.TypeA)
+	if _, err := handleDNSQuery(msg); err != nil {
+		t.Fatalf("DNS fallback: %v", err)
+	}
+	if dnsExchangeIdx.Load() != 1 {
+		t.Fatal("backup was not used")
+	}
+}

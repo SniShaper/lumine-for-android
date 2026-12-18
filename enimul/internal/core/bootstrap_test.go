@@ -5,6 +5,7 @@ import (
 	"net"
 	"testing"
 
+	"github.com/lzpls/enimul/internal/addrtrie"
 	"github.com/lzpls/enimul/internal/freelru"
 )
 
@@ -73,5 +74,21 @@ func TestPickBootstrapIPFallsBackToFirstWhenNoIPv4(t *testing.T) {
 	})
 	if ip != "2001:db8::1" {
 		t.Fatalf("expected first address as fallback, got %s", ip)
+	}
+}
+
+func TestDoHWithoutHostsBootstrapsOriginalName(t *testing.T) {
+	withFakeIPFixtures(t)
+	oldHosts, oldLookup := hostsMatcher, bootstrapLookupIP
+	t.Cleanup(func() { hostsMatcher = oldHosts; bootstrapLookupIP = oldLookup })
+	hostsMatcher = addrtrie.NewDomainMatcher[string]()
+	bootstrapLookupIP = func(_ context.Context, host string) ([]net.IPAddr, error) {
+		if host != "resolver.example" {
+			t.Fatalf("unexpected host %q", host)
+		}
+		return []net.IPAddr{{IP: net.IPv4(192, 0, 2, 123)}}, nil
+	}
+	if _, err := genDoHDialFuncFor("https://resolver.example/dns-query"); err != nil {
+		t.Fatal(err)
 	}
 }

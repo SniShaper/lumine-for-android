@@ -143,6 +143,7 @@ jobs:
           ./gradlew assembleDebug -x test -x connectedAndroidTest
 
       - name: Verify and stage custom APK
+        id: verify
         shell: bash
         run: |
           set -euo pipefail
@@ -152,23 +153,41 @@ jobs:
 
           aapt="$ANDROID_SDK_ROOT/build-tools/$ANDROID_BUILD_TOOLS/aapt"
           apksigner="$ANDROID_SDK_ROOT/build-tools/$ANDROID_BUILD_TOOLS/apksigner"
-          package_name="$("$aapt" dump badging "$apk" | sed -n "s/^package: name='\([^']*\)'.*/\1/p" | head -n 1)"
+          badging="$("$aapt" dump badging "$apk")"
+          package_name="$(sed -n "s/^package: name='\([^']*\)'.*/\1/p" <<< "$badging" | head -n 1)"
           test "$package_name" = "com.moi.lumine.custom"
-          echo "Verified package: $package_name"
+          grep -Fq "application-label:'Lumine Custom'" <<< "$badging"
 
           abis="$(unzip -Z1 "$apk" | awk -F/ '$1 == "lib" && $3 ~ /\.so$/ { print $2 }' | sort -u)"
           test "$abis" = "arm64-v8a"
-          echo "Verified ABI: $abis"
 
-          "$apksigner" verify --verbose --print-certs "$apk"
+          signature_report="$("$apksigner" verify --verbose --print-certs "$apk")"
+          printf '%s\n' "$signature_report"
+          signer_sha256="$(awk -F': ' '/Signer #1 certificate SHA-256 digest:/ { print $2; exit }' <<< "$signature_report")"
+          test -n "$signer_sha256"
+
           mkdir -p dist
           cp "$apk" dist/Lumine-custom.apk
-          sha256sum dist/Lumine-custom.apk
+          apk_sha256="$(sha256sum dist/Lumine-custom.apk | awk '{ print $1 }')"
+          printf '%s  %s\n' "$apk_sha256" "Lumine-custom.apk" > dist/Lumine-custom.apk.sha256
+          echo "sha256=$apk_sha256" >> "$GITHUB_OUTPUT"
+          {
+            echo '## Lumine Custom APK verification'
+            echo '- Package: `com.moi.lumine.custom`'
+            echo '- Display name: `Lumine Custom`'
+            echo '- ABI: `arm64-v8a`'
+            echo '- APK signature: verified by apksigner'
+            echo "- Signer certificate SHA-256: `$signer_sha256`"
+            echo "- APK SHA-256: `$apk_sha256`"
+          } >> "$GITHUB_STEP_SUMMARY"
+          cat dist/Lumine-custom.apk.sha256
 
       - name: Upload custom APK
         uses: actions/upload-artifact@v7
         with:
-          name: lumine-custom-${{ github.sha }}
-          path: dist/Lumine-custom.apk
+          name: lumine-custom-${{ steps.verify.outputs.sha256 }}
+          path: |
+            dist/Lumine-custom.apk
+            dist/Lumine-custom.apk.sha256
           if-no-files-found: error
           retention-days: 7

@@ -156,3 +156,19 @@ func TestInvalidNAT64PrefixRejected(t *testing.T) {
 		}
 	}
 }
+
+func TestNAT64PrefixStrictBoundaries(t *testing.T) {
+	for _, prefix := range []string{"2001:67c:2960:6464::", "64:ff9b::/96"} {
+		if _, err := parseNAT64Prefix(prefix); err != nil {
+			t.Errorf("valid %q: %v", prefix, err)
+		}
+	}
+	for _, prefix := range []string{"2001:db8::1", "2001:db8::/64", "::ffff:192.0.2.0/96", "not-an-ip"} {
+		if _, err := parseNAT64Prefix(prefix); err == nil {
+			t.Errorf("invalid prefix accepted: %q", prefix)
+		}
+		if _, ok := mapNAT64Addr("192.0.2.1", prefix); ok {
+			t.Errorf("invalid prefix failed open: %q", prefix)
+		}
+	}
+}

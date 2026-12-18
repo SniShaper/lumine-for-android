@@ -100,7 +100,10 @@ object NetworkMonitor {
         if (now - lastChangeAt < CHANGE_DEBOUNCE_MS) return
         lastChangeAt = now
         runCatching { mobile.Mobile.onNetworkChanged() }
-            .onSuccess { Log.i(TAG, "$label: engine caches cleared") }
+            .onSuccess { error ->
+                if (error.isBlank()) Log.i(TAG, "$label: engine caches cleared")
+                else Log.w(TAG, "$label: onNetworkChanged failed: $error")
+            }
             .onFailure { Log.w(TAG, "$label: onNetworkChanged failed", it) }
         detectJob?.cancel()
         detectJob = scope.launch { detect(app, cm, network, label) }

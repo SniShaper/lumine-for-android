@@ -205,11 +205,15 @@ func GetStats() string {
 }
 
 func OnNetworkChanged() string {
-	if err := lumine.ResetRuntimeState(); err != nil {
+	return onNetworkChanged(lumine.ResetRuntimeState)
+}
+
+func onNetworkChanged(reset func() error) string {
+	if err := reset(); err != nil {
 		mainLogger.Error("network changed: reset runtime state: ", err)
-	} else {
-		mainLogger.Info("network changed: runtime caches cleared")
+		return fmt.Sprintf("network changed: reset runtime state: %v", err)
 	}
+	mainLogger.Info("network changed: runtime caches cleared")
 	return ""
 }
 

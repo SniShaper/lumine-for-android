@@ -2715,5 +2715,6 @@
     "zws5.web.telegram.org": {
       "host": "149.154.170.200"
     }
-  }
+  },
+  "block_udp_443": true
 }

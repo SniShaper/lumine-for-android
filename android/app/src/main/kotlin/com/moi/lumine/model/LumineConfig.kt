@@ -5,6 +5,7 @@ import com.squareup.moshi.JsonClass
 
 @JsonClass(generateAdapter = true)
 data class LumineConfig(
+    @Json(name = "block_udp_443") val blockUdp443: Boolean? = null,
     @Json(name = "log_level") val logLevel: String = "INFO",
     @Json(name = "log_output") val logOutput: String? = null,
     @Json(name = "socks5_address") val socks5Address: String = "127.0.0.1:1080",
@@ -82,6 +83,7 @@ data class TtlProbingConfig(
 
 @JsonClass(generateAdapter = true)
 data class Policy(
+    @Json(name = "block_udp_443") val blockUdp443: Boolean? = null,
     @Json(name = "reply_first") val replyFirst: Boolean? = null,
     @Json(name = "sniff_override") val sniffOverride: String? = null,
     @Json(name = "dns_mode") val dnsMode: String? = null,

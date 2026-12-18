@@ -133,6 +133,10 @@ func (pc *luminePacketConn) WriteTo(b []byte, addr net.Addr) (int, error) {
 		lumine.AddBlockedConn()
 		return 0, fmt.Errorf("blocked by policy: %s", originHost)
 	}
+	if udpAddr.Port == 443 && lumine.ShouldBlockUDP443(plan.Policy) {
+		pc.logger.Info("Drop UDP 443: ", originHost)
+		return len(b), nil
+	}
 
 	dst, err := net.ResolveUDPAddr("udp", plan.TargetAddress())
 	if err != nil {

@@ -20,7 +20,7 @@ func TestMapNAT64Addr(t *testing.T) {
 		{"bare prefix maps ipv4", "151.101.195.42", "2001:67c:2960:6464::", "2001:67c:2960:6464::9765:c32a", true},
 		{"cidr prefix maps ipv4", "151.101.195.42", "2001:67c:2960:6464::/96", "2001:67c:2960:6464::9765:c32a", true},
 		{"microsoft edge", "13.107.42.13", "2a01:4f9:c010:3f02:64::", "2a01:4f9:c010:3f02:64:0:d6b:2a0d", true},
-		{"invalid prefix passthrough", "151.101.195.42", "not-a-prefix", "151.101.195.42", true},
+		{"invalid prefix rejected", "151.101.195.42", "not-a-prefix", "151.101.195.42", false},
 	}
 	for _, tc := range cases {
 		t.Run(tc.name, func(t *testing.T) {
@@ -144,5 +144,15 @@ func TestPolicyStringNat64(t *testing.T) {
 	s := p.String()
 	if !strings.Contains(s, "nat64=2001:67c:2960:6464::") {
 		t.Fatalf("policy string missing nat64: %s", s)
+	}
+}
+
+func TestInvalidNAT64PrefixRejected(t *testing.T) {
+	for _, x := range []string{"bad", "64:ff9b::/64", "64:ff9b::1/96", "192.0.2.0/96"} {
+		raw, _ := json.Marshal(map[string]string{"nat64_prefix": x})
+		var p Policy
+		if err := json.Unmarshal(raw, &p); err == nil {
+			t.Errorf("accepted %s", x)
+		}
 	}
 }

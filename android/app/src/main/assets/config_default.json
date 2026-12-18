@@ -43,20 +43,157 @@
     "ttl_cache_ttl": "86400s"
   },
   "ip_policies": {
-    "10.0.0.0/8;172.16.0.0/12;192.168.0.0/16;fc00::/7": {
+    "10.0.0.0/8": {
       "mode": "raw"
     },
-    "76.223.126.88;(216.150.1|216.150.16|216.198.79|216.230.84|216.230.86|64.29.17|76.76.21|66.33.60|198.169.1|198.169.2|64.239.109|64.239.123).0/24;64.125.81.216/29": {
-      "map_to": "64.29.17.1",
-      "num_records": 1,
-      "num_segs": 3,
-      "oob": true
+    "103.21.244.0/22": {
+      "mode": "tls-rf",
+      "map_to": "cdn.rpnet.cc"
     },
-    "(151.101|146.75|199.232).0.0/16": {
+    "103.22.200.0/22": {
+      "mode": "tls-rf",
+      "map_to": "cdn.rpnet.cc"
+    },
+    "103.31.4.0/22": {
+      "mode": "tls-rf",
+      "map_to": "cdn.rpnet.cc"
+    },
+    "104.16.0.0/13": {
+      "mode": "tls-rf",
+      "map_to": "cdn.rpnet.cc"
+    },
+    "104.24.0.0/14": {
+      "mode": "tls-rf",
+      "map_to": "cdn.rpnet.cc"
+    },
+    "108.138.0.0/15": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "108.156.0.0/14": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "108.162.192.0/18": {
+      "mode": "tls-rf",
+      "map_to": "cdn.rpnet.cc"
+    },
+    "111.13.171.128/25": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "111.13.185.0/25": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "116.129.226.0/24": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "118.193.97.0/24": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "119.147.182.0/24": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "120.232.236.0/24": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "120.253.240.192/26": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "120.253.241.160/27": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "120.253.245.128/25": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "120.52.12.64/26": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "120.52.153.192/26": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "120.52.22.96/27": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "120.52.39.128/27": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "13.113.196.64/26": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "13.113.203.0/24": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "13.124.199.0/24": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "13.134.24.0/23": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "13.134.94.0/23": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "13.203.133.0/26": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "13.210.67.128/26": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "13.224.0.0/14": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "13.228.69.0/24": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "13.233.177.192/26": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "13.249.0.0/16": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "13.32.0.0/15": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "13.35.0.0/16": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "13.54.63.128/26": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "13.59.250.0/26": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "130.176.0.0/16": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "131.0.72.0/22": {
+      "mode": "tls-rf",
+      "map_to": "cdn.rpnet.cc"
+    },
+    "141.101.64.0/18": {
+      "mode": "tls-rf",
+      "map_to": "cdn.rpnet.cc"
+    },
+    "143.204.0.0/16": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "144.220.0.0/16": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "146.75.0.0/16": {
       "map_to": "146.75.48.0/22"
     },
-    "3.160.0.0/12;18.64.0.0/13;(3.172|13.224|108.156).0.0/14;(13.32|18.154|18.160|18.164|18.172|18.238|18.244|52.84|65.8|108.138).0.0/15;(13.35|13.249|15.158|54.182|54.192|54.230|64.252|99.84|99.86|130.176|143.204|144.220).0.0/16;(52.124.128|52.222.128|54.239.128|71.152.0).0/17;(52.46.0|54.230.192|54.240.128|70.132.0).0/18;(23.91.0|52.82.128|204.246.160|205.251.192|216.137.32).0/19;(18.199.64|44.220.192).0/20;(3.107.40|35.93.168|47.129.80|51.44.232|205.251.248).0/21;(3.146.232|3.147.164|3.147.244|18.175.64|18.230.228).0/22;(3.101.158|3.236.48|13.134.24|13.134.94|18.192.142|18.200.212|56.125.46).0/23;(3.11.53|3.29.40|3.128.93|3.134.215|13.113.203|13.124.199|13.228.69|15.188.184|34.195.252|34.226.14|35.158.136|36.103.232|43.218.56|44.222.66|44.227.178|52.47.139|52.57.254|56.125.48|57.182.253|58.254.138|99.79.169|116.129.226|118.193.97|119.147.182|120.232.236|180.163.57).0/24;(3.231.2|34.216.51|52.56.127|57.183.42|111.13.185).0/25;(3.10.17|3.35.130|15.207.13|15.207.213|18.216.170|44.234.108|111.13.171|120.253.245).128/25;(13.54.63|13.210.67|35.167.191|52.15.127|52.52.191|52.66.194|52.78.247|54.233.255).128/26;(3.236.169|13.233.177|18.229.220|34.223.80|35.162.63|52.199.127|120.52.153|120.253.240).192/26;(3.29.57|13.59.250|13.203.133|43.218.71|52.212.248|52.220.191).0/26;(13.113.196|120.52.12).64/26;(3.234.232.224|34.223.12.224|120.52.22.96|120.52.39.128|120.253.241.160)/27;44.234.90.252/30": {
+    "15.158.0.0/16": {
       "map_to": "futuregadget-lab.com"
+    },
+    "15.188.184.0/24": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "15.207.13.128/25": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "15.207.213.128/25": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "151.101.0.0/16": {
+      "map_to": "146.75.48.0/22"
     },
     "162.125.0.0/16": {
       "map_to": "162.125.1.0/24",
@@ -64,56 +201,1202 @@
       "num_records": 1,
       "num_segs": 3
     },
-    "173.245.48.0/20;103.21.244.0/22;103.22.200.0/22;103.31.4.0/22;141.101.64.0/18;108.162.192.0/18;190.93.240.0/20;188.114.96.0/20;197.234.240.0/22;198.41.128.0/17;162.158.0.0/15;104.16.0.0/13;104.24.0.0/14;172.64.0.0/13;131.0.72.0/22": {
+    "162.158.0.0/15": {
       "mode": "tls-rf",
       "map_to": "cdn.rpnet.cc"
+    },
+    "172.16.0.0/12": {
+      "mode": "raw"
+    },
+    "172.64.0.0/13": {
+      "mode": "tls-rf",
+      "map_to": "cdn.rpnet.cc"
+    },
+    "173.245.48.0/20": {
+      "mode": "tls-rf",
+      "map_to": "cdn.rpnet.cc"
+    },
+    "18.154.0.0/15": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "18.160.0.0/15": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "18.164.0.0/15": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "18.172.0.0/15": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "18.175.64.0/22": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "18.192.142.0/23": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "18.199.64.0/20": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "18.200.212.0/23": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "18.216.170.128/25": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "18.229.220.192/26": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "18.230.228.0/22": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "18.238.0.0/15": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "18.244.0.0/15": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "18.64.0.0/13": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "180.163.57.0/24": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "188.114.96.0/20": {
+      "mode": "tls-rf",
+      "map_to": "cdn.rpnet.cc"
+    },
+    "190.93.240.0/20": {
+      "mode": "tls-rf",
+      "map_to": "cdn.rpnet.cc"
+    },
+    "192.168.0.0/16": {
+      "mode": "raw"
+    },
+    "197.234.240.0/22": {
+      "mode": "tls-rf",
+      "map_to": "cdn.rpnet.cc"
+    },
+    "198.169.1.0/24": {
+      "map_to": "64.29.17.1",
+      "num_records": 1,
+      "num_segs": 3,
+      "oob": true
+    },
+    "198.169.2.0/24": {
+      "map_to": "64.29.17.1",
+      "num_records": 1,
+      "num_segs": 3,
+      "oob": true
+    },
+    "198.41.128.0/17": {
+      "mode": "tls-rf",
+      "map_to": "cdn.rpnet.cc"
+    },
+    "199.232.0.0/16": {
+      "map_to": "146.75.48.0/22"
+    },
+    "204.246.160.0/19": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "205.251.192.0/19": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "205.251.248.0/21": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "216.137.32.0/19": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "216.150.1.0/24": {
+      "map_to": "64.29.17.1",
+      "num_records": 1,
+      "num_segs": 3,
+      "oob": true
+    },
+    "216.150.16.0/24": {
+      "map_to": "64.29.17.1",
+      "num_records": 1,
+      "num_segs": 3,
+      "oob": true
+    },
+    "216.198.79.0/24": {
+      "map_to": "64.29.17.1",
+      "num_records": 1,
+      "num_segs": 3,
+      "oob": true
+    },
+    "216.230.84.0/24": {
+      "map_to": "64.29.17.1",
+      "num_records": 1,
+      "num_segs": 3,
+      "oob": true
+    },
+    "216.230.86.0/24": {
+      "map_to": "64.29.17.1",
+      "num_records": 1,
+      "num_segs": 3,
+      "oob": true
+    },
+    "23.91.0.0/19": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "3.10.17.128/25": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "3.101.158.0/23": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "3.107.40.0/21": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "3.11.53.0/24": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "3.128.93.0/24": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "3.134.215.0/24": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "3.146.232.0/22": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "3.147.164.0/22": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "3.147.244.0/22": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "3.160.0.0/12": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "3.172.0.0/14": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "3.231.2.0/25": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "3.234.232.224/27": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "3.236.169.192/26": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "3.236.48.0/23": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "3.29.40.0/24": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "3.29.57.0/26": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "3.35.130.128/25": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "34.195.252.0/24": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "34.216.51.0/25": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "34.223.12.224/27": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "34.223.80.192/26": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "34.226.14.0/24": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "35.158.136.0/24": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "35.162.63.192/26": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "35.167.191.128/26": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "35.93.168.0/21": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "36.103.232.0/24": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "43.218.56.0/24": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "43.218.71.0/26": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "44.220.192.0/20": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "44.222.66.0/24": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "44.227.178.0/24": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "44.234.108.128/25": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "44.234.90.252/30": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "47.129.80.0/21": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "51.44.232.0/21": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "52.124.128.0/17": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "52.15.127.128/26": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "52.199.127.192/26": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "52.212.248.0/26": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "52.220.191.0/26": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "52.222.128.0/17": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "52.46.0.0/18": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "52.47.139.0/24": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "52.52.191.128/26": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "52.56.127.0/25": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "52.57.254.0/24": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "52.66.194.128/26": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "52.78.247.128/26": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "52.82.128.0/19": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "52.84.0.0/15": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "54.182.0.0/16": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "54.192.0.0/16": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "54.230.0.0/16": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "54.230.192.0/18": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "54.233.255.128/26": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "54.239.128.0/17": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "54.240.128.0/18": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "56.125.46.0/23": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "56.125.48.0/24": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "57.182.253.0/24": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "57.183.42.0/25": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "58.254.138.0/24": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "64.125.81.216/29": {
+      "map_to": "64.29.17.1",
+      "num_records": 1,
+      "num_segs": 3,
+      "oob": true
+    },
+    "64.239.109.0/24": {
+      "map_to": "64.29.17.1",
+      "num_records": 1,
+      "num_segs": 3,
+      "oob": true
+    },
+    "64.239.123.0/24": {
+      "map_to": "64.29.17.1",
+      "num_records": 1,
+      "num_segs": 3,
+      "oob": true
+    },
+    "64.252.0.0/16": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "64.29.17.0/24": {
+      "map_to": "64.29.17.1",
+      "num_records": 1,
+      "num_segs": 3,
+      "oob": true
+    },
+    "65.8.0.0/15": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "66.33.60.0/24": {
+      "map_to": "64.29.17.1",
+      "num_records": 1,
+      "num_segs": 3,
+      "oob": true
+    },
+    "70.132.0.0/18": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "71.152.0.0/17": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "76.223.126.88/32": {
+      "map_to": "64.29.17.1",
+      "num_records": 1,
+      "num_segs": 3,
+      "oob": true
+    },
+    "76.76.21.0/24": {
+      "map_to": "64.29.17.1",
+      "num_records": 1,
+      "num_segs": 3,
+      "oob": true
+    },
+    "99.79.169.0/24": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "99.84.0.0/16": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "99.86.0.0/16": {
+      "map_to": "futuregadget-lab.com"
+    },
+    "fc00::/7": {
+      "mode": "raw"
     }
   },
   "domain_policies": {
-    "xwfpeb16ii.cloudflare-gateway.com": {
-      "host": "cdn.rpnet.cc"
+    "a.pixiv.org": {
+      "host": "210.140.139.183"
     },
-    "facebook.com;*.facebook.com;fb.com;*.fb.com;fbcdn.net;*.fbcdn.net;fbsbx.com;*.fbsbx.com;facebook.net;*.facebook.net;instagram.com;*.instagram.com;cdninstagram.com;*.cdninstagram.com;threads.net;*.threads.net;messenger.com;*.messenger.com;m.me;*.m.me;meta.com;*.meta.com;meta.ai;*.meta.ai;oculus.com;*.oculus.com;whatsapp.com;*.whatsapp.com;whatsapp.net;*.whatsapp.net;whatsapp-cdn.net;*.whatsapp-cdn.net;tfbnw.net;*.tfbnw.net": {
+    "abs-0.twimg.com": {
+      "host": "146.75.48.159"
+    },
+    "abs.twimg.com": {
+      "host": "172.64.229.211",
       "mode": "tls-rf"
     },
-    "*(wikimedia|wikipedia|wiktionary|wikiversity|wikivoyage|wikisource|wikinews|wikidata|mediawiki|wikifunctions|wikibooks|wikiquote).org": {
-      "host": "185.15.58.224"
+    "*.abs.twimg.com": {
+      "mode": "tls-rf"
     },
-    "upload.wikimedia.org": {
-      "host": "185.15.58.240"
+    "admin.microsoft.com": {
+      "mode": "direct",
+      "nat64_prefix": "2001:67c:2960:6464::"
     },
-    "web.archive.org": {
-      "host": "207.241.237.3"
+    "*.admin.microsoft.com": {
+      "mode": "direct",
+      "nat64_prefix": "2001:67c:2960:6464::"
     },
-    "(www.|)archive.org": {
-      "host": "207.241.225.120"
+    "ads.nicovideo.jp": {
+      "mode": "block"
     },
-    "(gist.|)github.com": {
-      "host": "20.207.73.82"
+    "*.ads.nicovideo.jp": {
+      "mode": "block"
     },
-    "api.github.com": {
-      "host": "20.207.73.85"
+    "ai.dev": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
     },
-    "codeload.github.com": {
-      "host": "20.207.73.88"
-    },
-    "uploads.github.com": {
-      "host": "20.207.73.81"
+    "*.ai.dev": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
     },
     "alive.github.com": {
       "host": "140.82.112.26"
     },
-    "*(github.io|.githubusercontent.com);(page|doc)s.github.com": {
+    "amazon.co.jp": {
+      "mode": "tls-rf"
+    },
+    "*.amazon.co.jp": {
+      "mode": "tls-rf"
+    },
+    "amazontrust.com": {
+      "mode": "raw",
+      "host": "self"
+    },
+    "*.amazontrust.com": {
+      "mode": "raw",
+      "host": "self"
+    },
+    "android.com": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "*.android.com": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "annas-archive.gd": {
+      "mode": "tls-rf"
+    },
+    "*.annas-archive.gd": {
+      "mode": "tls-rf"
+    },
+    "annas-archive.gl": {
+      "mode": "tls-rf"
+    },
+    "*.annas-archive.gl": {
+      "mode": "tls-rf"
+    },
+    "annas-archive.pk": {
+      "mode": "tls-rf"
+    },
+    "*.annas-archive.pk": {
+      "mode": "tls-rf"
+    },
+    "anthropic.com": {
+      "mode": "tls-rf"
+    },
+    "*.anthropic.com": {
+      "mode": "tls-rf"
+    },
+    "api.bbc.co.uk": {
+      "mode": "tls-rf",
+      "dns_mode": "prefer_ipv4"
+    },
+    "*.api.bbc.co.uk": {
+      "mode": "tls-rf",
+      "dns_mode": "prefer_ipv4"
+    },
+    "api.bbc.com": {
+      "mode": "tls-rf"
+    },
+    "*.api.bbc.com": {
+      "mode": "tls-rf"
+    },
+    "api.bbci.co.uk": {
+      "mode": "tls-rf",
+      "dns_mode": "prefer_ipv4"
+    },
+    "*.api.bbci.co.uk": {
+      "mode": "tls-rf",
+      "dns_mode": "prefer_ipv4"
+    },
+    "api.e-hentai.org": {
+      "mode": "tls-rf",
+      "host": "5.79.104.110"
+    },
+    "*.api.e-hentai.org": {
+      "mode": "tls-rf",
+      "host": "5.79.104.110"
+    },
+    "api.github.com": {
+      "host": "20.207.73.85"
+    },
+    "app.pixiv.net": {
+      "host": "210.140.139.152"
+    },
+    "archive-it.org": {
+      "mode": "tls-rf",
+      "host": "207.241.224.44"
+    },
+    "*.archive-it.org": {
+      "mode": "tls-rf",
+      "host": "207.241.224.44"
+    },
+    "archive.li": {
+      "mode": "tls-rf",
+      "host": "103.70.115.11"
+    },
+    "*.archive.li": {
+      "mode": "tls-rf",
+      "host": "103.70.115.11"
+    },
+    "archive.org": {
+      "host": "207.241.225.120"
+    },
+    "archive.ph": {
+      "mode": "tls-rf",
+      "host": "107.189.8.227"
+    },
+    "*.archive.ph": {
+      "mode": "tls-rf",
+      "host": "107.189.8.227"
+    },
+    "archive.today": {
+      "mode": "tls-rf",
+      "host": "107.189.8.227"
+    },
+    "*.archive.today": {
+      "mode": "tls-rf",
+      "host": "107.189.8.227"
+    },
+    "arena.ai": {
+      "mode": "tls-rf",
+      "nat64_prefix": "2001:67c:2960:6464::"
+    },
+    "*.arena.ai": {
+      "mode": "tls-rf",
+      "nat64_prefix": "2001:67c:2960:6464::"
+    },
+    "arxiv.org": {
+      "mode": "direct",
+      "host": "151.101.131.42"
+    },
+    "*.arxiv.org": {
+      "mode": "direct",
+      "host": "151.101.131.42"
+    },
+    "asia.nikkei.com": {
+      "mode": "tls-rf"
+    },
+    "*.asia.nikkei.com": {
+      "mode": "tls-rf"
+    },
+    "assets-decodeurs.lemonde.fr": {
+      "mode": "tls-rf"
+    },
+    "*.assets-decodeurs.lemonde.fr": {
+      "mode": "tls-rf"
+    },
+    "assets.dropbox.com": {
+      "mode": "tls-rf"
+    },
+    "*.assets.dropbox.com": {
+      "mode": "tls-rf"
+    },
+    "audiomack.com": {
+      "mode": "tls-rf"
+    },
+    "*.audiomack.com": {
+      "mode": "tls-rf"
+    },
+    "avatars.githubusercontent.com": {
+      "mode": "tls-rf",
+      "host": "13.143.65.4"
+    },
+    "*.avatars.githubusercontent.com": {
+      "mode": "tls-rf",
+      "host": "13.143.65.4"
+    },
+    "aws.duplex.snapchat.com": {
+      "mode": "tls-rf"
+    },
+    "*.aws.duplex.snapchat.com": {
+      "mode": "tls-rf"
+    },
+    "bandcamp.com": {
+      "mode": "tls-rf"
+    },
+    "*.bandcamp.com": {
+      "mode": "tls-rf"
+    },
+    "bangumi.tv": {
+      "mode": "tls-rf"
+    },
+    "*.bangumi.tv": {
+      "mode": "tls-rf"
+    },
+    "bbci.co.uk": {
+      "mode": "tls-rf",
+      "dns_mode": "prefer_ipv4"
+    },
+    "*.bbci.co.uk": {
+      "mode": "tls-rf",
+      "dns_mode": "prefer_ipv4"
+    },
+    "bgithub.xyz": {
+      "mode": "tls-rf"
+    },
+    "*.bgithub.xyz": {
+      "mode": "tls-rf"
+    },
+    "bing.cn": {
+      "mode": "ttl-d"
+    },
+    "*.bing.cn": {
+      "mode": "ttl-d"
+    },
+    "bing.com": {
+      "mode": "direct",
+      "host": "150.171.28.10"
+    },
+    "*.bing.com": {
+      "mode": "direct",
+      "host": "150.171.28.10"
+    },
+    "bing.microsoftapp.net": {
+      "mode": "ttl-d"
+    },
+    "bing.net": {
+      "mode": "ttl-d"
+    },
+    "*.bing.net": {
+      "mode": "ttl-d"
+    },
+    "bingapis.com": {
+      "mode": "direct",
+      "nat64_prefix": "2001:67c:2960:6464::"
+    },
+    "*.bingapis.com": {
+      "mode": "direct",
+      "nat64_prefix": "2001:67c:2960:6464::"
+    },
+    "bitbucket.org": {
+      "mode": "direct"
+    },
+    "*.bitbucket.org": {
+      "mode": "direct"
+    },
+    "blog.adeelahmad.net": {
+      "mode": "tls-rf"
+    },
+    "*.blog.adeelahmad.net": {
+      "mode": "tls-rf"
+    },
+    "blog.google": {
+      "mode": "tls-rf",
+      "dns_mode": "prefer_ipv6"
+    },
+    "*.blog.google": {
+      "mode": "tls-rf",
+      "dns_mode": "prefer_ipv6"
+    },
+    "blogblog.com": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "*.blogblog.com": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "blogger.com": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "*.blogger.com": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "blogspot.com": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "*.blogspot.com": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "bloomberg.com": {
+      "mode": "tls-rf"
+    },
+    "*.bloomberg.com": {
+      "mode": "tls-rf"
+    },
+    "browser.events.data.msn.cn": {
+      "mode": "block"
+    },
+    "camo.githubusercontent.com": {
+      "mode": "tls-rf",
+      "host": "13.143.65.4"
+    },
+    "*.camo.githubusercontent.com": {
+      "mode": "tls-rf",
+      "host": "13.143.65.4"
+    },
+    "cdn.bsky.app": {
+      "mode": "tls-rf"
+    },
+    "*.cdn.bsky.app": {
+      "mode": "tls-rf"
+    },
+    "cdn.openai.com": {
+      "mode": "tls-rf"
+    },
+    "*.cdn.openai.com": {
+      "mode": "tls-rf"
+    },
+    "cdn2.suno.ai": {
+      "mode": "direct"
+    },
+    "*.cdn2.suno.ai": {
+      "mode": "direct"
+    },
+    "cdninstagram.com": {
+      "mode": "tls-rf"
+    },
+    "*.cdninstagram.com": {
+      "mode": "tls-rf"
+    },
+    "challenges.cloudflare.com": {
+      "mode": "direct"
+    },
+    "*.challenges.cloudflare.com": {
+      "mode": "direct"
+    },
+    "character.ai": {
+      "mode": "tls-rf",
+      "nat64_prefix": "2001:67c:2960:6464::"
+    },
+    "*.character.ai": {
+      "mode": "tls-rf",
+      "nat64_prefix": "2001:67c:2960:6464::"
+    },
+    "chat-ws.x.com": {
+      "mode": "tls-rf"
+    },
+    "*.chat-ws.x.com": {
+      "mode": "tls-rf"
+    },
+    "chat.mistral.ai": {
+      "mode": "tls-rf"
+    },
+    "*.chat.mistral.ai": {
+      "mode": "tls-rf"
+    },
+    "chatgpt.com": {
+      "mode": "tls-rf",
+      "nat64_prefix": "2001:67c:2960:6464::"
+    },
+    "*.chatgpt.com": {
+      "mode": "tls-rf",
+      "nat64_prefix": "2001:67c:2960:6464::"
+    },
+    "chomium.org": {
+      "mode": "raw",
+      "host": "self"
+    },
+    "chrome.com": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "*.chrome.com": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "chromium.org": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "*.chromium.org": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "claude.ai": {
+      "mode": "tls-rf",
+      "nat64_prefix": "2001:67c:2960:6464::"
+    },
+    "*.claude.ai": {
+      "mode": "tls-rf",
+      "nat64_prefix": "2001:67c:2960:6464::"
+    },
+    "clients6.google.com": {
+      "mode": "tls-rf",
+      "host": "47.102.115.14"
+    },
+    "*.clients6.google.com": {
+      "mode": "tls-rf",
+      "host": "47.102.115.14"
+    },
+    "cms-assets.xboxservices.com": {
+      "mode": "direct",
+      "host": "150.171.110.131"
+    },
+    "*.cms-assets.xboxservices.com": {
+      "mode": "direct",
+      "host": "150.171.110.131"
+    },
+    "cn.nytimes.com": {},
+    "codeload.github.com": {
+      "host": "20.207.73.88"
+    },
+    "collector.github.com": {
+      "mode": "block"
+    },
+    "community.steamstatic.com": {
+      "mode": "tls-rf"
+    },
+    "*.community.steamstatic.com": {
+      "mode": "tls-rf"
+    },
+    "d.pixiv.org": {
+      "host": "210.140.139.183"
+    },
+    "dailymotion.com": {
+      "mode": "tls-rf",
+      "host": "195.8.215.137"
+    },
+    "*.dailymotion.com": {
+      "mode": "tls-rf",
+      "host": "195.8.215.137"
+    },
+    "darioamodei.com": {
+      "mode": "direct",
+      "host": "198.202.211.2"
+    },
+    "*.darioamodei.com": {
+      "mode": "direct",
+      "host": "198.202.211.2"
+    },
+    "deepmind.google": {
+      "mode": "tls-rf",
+      "host": "216.239.32.21"
+    },
+    "*.deepmind.google": {
+      "mode": "tls-rf",
+      "host": "216.239.32.21"
+    },
+    "deepwiki.com": {
+      "mode": "direct",
+      "host": "64.29.17.1"
+    },
+    "*.deepwiki.com": {
+      "mode": "direct",
+      "host": "64.29.17.1"
+    },
+    "deviantart.com": {
+      "mode": "tls-rf"
+    },
+    "*.deviantart.com": {
+      "mode": "tls-rf"
+    },
+    "discord.gg": {
+      "mode": "tls-rf"
+    },
+    "*.discord.gg": {
+      "mode": "tls-rf"
+    },
+    "disk.yandex.com": {
+      "host": "87.250.250.50",
+      "mode": "tls-rf",
+      "num_records": 1,
+      "num_segs": 3
+    },
+    "*.disk.yandex.com": {
+      "host": "87.250.250.50",
+      "mode": "tls-rf",
+      "num_records": 1,
+      "num_segs": 3
+    },
+    "dl.google.com": {
+      "mode": "raw",
+      "host": "self"
+    },
+    "dlsite.ne.jp": {
+      "mode": "tls-rf",
+      "host": "210.140.64.86"
+    },
+    "*.dlsite.ne.jp": {
+      "mode": "tls-rf",
+      "host": "210.140.64.86"
+    },
+    "docker.io": {
+      "mode": "tls-rf"
+    },
+    "*.docker.io": {
+      "mode": "tls-rf"
+    },
+    "docs.github.com": {
       "host": "146.75.48.133"
     },
-    "objects-origin.githubusercontent.com": {
-      "host": "140.82.113.22"
+    "*.docs.github.com": {
+      "mode": "tls-rf"
     },
-    "(cn|purr|et).nytimes.com": {},
-    "*nyt(imes|).com": {
-      "host": "199.232.137.164"
+    "ehgt.org": {
+      "mode": "tls-rf"
     },
-    "*(google.com|google.com.hk|gmail.com|google.dev|googleapis.com|gstatic.com|googleusercontent.com|.google|goo.gl|translate.goog|android.com|ai.dev|blogger.com|blogspot.com|blogblog.com|chrome.com|chromium.org|golang.org|youtube.com|youtu.be|youtube-nocookie.com|.ytimg.com|.ggpht.com|gvt1.com|withgoogle.com|googlesource.com)": {
+    "*.ehgt.org": {
+      "mode": "tls-rf"
+    },
+    "ehwiki.org": {
+      "mode": "tls-rf"
+    },
+    "*.ehwiki.org": {
+      "mode": "tls-rf"
+    },
+    "element.io": {
+      "mode": "tls-rf"
+    },
+    "*.element.io": {
+      "mode": "tls-rf"
+    },
+    "emp.bbc.co.uk": {
+      "mode": "tls-rf",
+      "dns_mode": "prefer_ipv4"
+    },
+    "*.emp.bbc.co.uk": {
+      "mode": "tls-rf",
+      "dns_mode": "prefer_ipv4"
+    },
+    "epicgames.com": {
+      "mode": "tls-rf"
+    },
+    "*.epicgames.com": {
+      "mode": "tls-rf"
+    },
+    "et.nytimes.com": {},
+    "etsy.com": {
+      "mode": "tls-rf"
+    },
+    "*.etsy.com": {
+      "mode": "tls-rf"
+    },
+    "events.bsky.app": {
+      "mode": "tls-rf"
+    },
+    "*.events.bsky.app": {
+      "mode": "tls-rf"
+    },
+    "external-content.duckduckgo.com": {
+      "mode": "tls-rf"
+    },
+    "*.external-content.duckduckgo.com": {
+      "mode": "tls-rf"
+    },
+    "f-droid.org": {
+      "mode": "tls-rf",
+      "host": "37.218.243.72"
+    },
+    "*.f-droid.org": {
+      "mode": "tls-rf",
+      "host": "37.218.243.72"
+    },
+    "facebook.com": {
+      "mode": "tls-rf"
+    },
+    "*.facebook.com": {
+      "mode": "tls-rf"
+    },
+    "facebook.net": {
+      "mode": "tls-rf"
+    },
+    "*.facebook.net": {
+      "mode": "tls-rf"
+    },
+    "fastly.restofworld.org": {
+      "mode": "tls-rf"
+    },
+    "*.fastly.restofworld.org": {
+      "mode": "tls-rf"
+    },
+    "fb.com": {
+      "mode": "tls-rf"
+    },
+    "*.fb.com": {
+      "mode": "tls-rf"
+    },
+    "fbcdn.net": {
+      "mode": "tls-rf"
+    },
+    "*.fbcdn.net": {
+      "mode": "tls-rf"
+    },
+    "fbsbx.com": {
+      "mode": "tls-rf"
+    },
+    "*.fbsbx.com": {
+      "mode": "tls-rf"
+    },
+    "files.bbci.co.uk": {
+      "mode": "tls-rf"
+    },
+    "*.files.bbci.co.uk": {
+      "mode": "tls-rf"
+    },
+    "files.mastodon.social": {
+      "mode": "tls-rf",
+      "host": "151.101.129.91"
+    },
+    "*.files.mastodon.social": {
+      "mode": "tls-rf",
+      "host": "151.101.129.91"
+    },
+    "forum.f-droid.org": {
+      "mode": "tls-rf",
+      "host": "37.218.242.53"
+    },
+    "*.forum.f-droid.org": {
+      "mode": "tls-rf",
+      "host": "37.218.242.53"
+    },
+    "fp.dropbox.com": {
+      "mode": "tls-rf"
+    },
+    "*.fp.dropbox.com": {
+      "mode": "tls-rf"
+    },
+    "*.ggpht.com": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "gist.github.com": {
+      "host": "20.207.73.82"
+    },
+    "github.com": {
+      "host": "20.207.73.82"
+    },
+    "github.io": {
+      "host": "146.75.48.133"
+    },
+    "*.github.io": {
+      "host": "146.75.48.133"
+    },
+    "githubassets.com": {
+      "mode": "tls-rf"
+    },
+    "*.githubassets.com": {
+      "mode": "tls-rf"
+    },
+    "*.githubusercontent.com": {
+      "host": "146.75.48.133"
+    },
+    "gitlab.com": {
+      "mode": "tls-rf"
+    },
+    "*.gitlab.com": {
+      "mode": "tls-rf"
+    },
+    "gmail.com": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "*.gmail.com": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "go.microsoft.com": {
+      "mode": "direct"
+    },
+    "*.go.microsoft.com": {
+      "mode": "direct"
+    },
+    "go.trouter.skype.com": {
+      "mode": "tls-rf"
+    },
+    "*.go.trouter.skype.com": {
+      "mode": "tls-rf"
+    },
+    "golang.org": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "*.golang.org": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "goo.gl": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "*.goo.gl": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "*.google": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "google.com": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "*.google.com": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "google.com.hk": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "*.google.com.hk": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "google.dev": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "*.google.dev": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "googleapis.com": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "*.googleapis.com": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "googlesource.com": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "*.googlesource.com": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "googleusercontent.com": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "*.googleusercontent.com": {
       "host": "8.137.102.117",
       "tls13_only": true,
       "http_status": 302
@@ -121,31 +1404,430 @@
     "*.googlevideo.com": {
       "dns_mode": "prefer_ipv6"
     },
-    "*telegram.(org|me);t.me": {
-      "host": "149.154.161.145"
-    },
-    "zws5(|-1).web.telegram.org": {
-      "host": "149.154.170.200"
-    },
-    "platform.twitter.com": {
-      "host": "146.75.120.157"
-    },
-    "(video|abs|pbs).twimg.com": {
-      "host": "172.64.229.211",
+    "*.gov": {
       "mode": "tls-rf"
     },
-    "abs-0.twimg.com": {
-      "host": "146.75.48.159"
+    "grok.com": {
+      "mode": "tls-rf",
+      "nat64_prefix": "2001:67c:2960:6464::"
     },
-    "video.pscp.tv": {
-      "host": "146.75.34.164"
+    "*.grok.com": {
+      "mode": "tls-rf",
+      "nat64_prefix": "2001:67c:2960:6464::"
     },
-    "*bing.(com|cn|net);r.bing.com;bing.microsoftapp.net;*microsoft(|online).com;*(live|msn|skype).com;*office.(com|net)": {
+    "gstatic.com": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "*.gstatic.com": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "gvt1.com": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "*.gvt1.com": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "hitomi.la": {
+      "mode": "tls-rf"
+    },
+    "*.hitomi.la": {
+      "mode": "tls-rf"
+    },
+    "huggingface.co": {
+      "mode": "tls-rf"
+    },
+    "*.huggingface.co": {
+      "mode": "tls-rf"
+    },
+    "i-scmp.com": {
+      "mode": "tls-rf"
+    },
+    "*.i-scmp.com": {
+      "mode": "tls-rf"
+    },
+    "i.pximg.net": {
+      "host": "210.140.139.135"
+    },
+    "ichef.bbci.co.uk": {
+      "mode": "tls-rf",
+      "dns_mode": "prefer_ipv4"
+    },
+    "*.ichef.bbci.co.uk": {
+      "mode": "tls-rf",
+      "dns_mode": "prefer_ipv4"
+    },
+    "*.icu": {
+      "mode": "tls-rf"
+    },
+    "img-works.pximg.net": {
+      "host": "210.140.139.135"
+    },
+    "imgur.com": {
+      "mode": "tls-rf"
+    },
+    "*.imgur.com": {
+      "mode": "tls-rf"
+    },
+    "imp.pixiv.net": {
+      "mode": "block"
+    },
+    "indiatimes.com": {
+      "mode": "tls-rf"
+    },
+    "*.indiatimes.com": {
+      "mode": "tls-rf"
+    },
+    "instagram.com": {
+      "mode": "tls-rf"
+    },
+    "*.instagram.com": {
+      "mode": "tls-rf"
+    },
+    "istockphoto.com": {
+      "mode": "tls-rf"
+    },
+    "*.istockphoto.com": {
+      "mode": "tls-rf"
+    },
+    "jtvnw.net": {
+      "mode": "tls-rf"
+    },
+    "*.jtvnw.net": {
+      "mode": "tls-rf"
+    },
+    "kavin.rocks": {
+      "mode": "tls-rf",
+      "host": "76.76.21.21"
+    },
+    "*.kavin.rocks": {
+      "mode": "tls-rf",
+      "host": "76.76.21.21"
+    },
+    "lc-event.pixiv.net": {
+      "host": "210.140.139.185"
+    },
+    "learn-video.azurefd.net": {
+      "mode": "direct",
+      "host": "150.171.110.135"
+    },
+    "*.learn-video.azurefd.net": {
+      "mode": "direct",
+      "host": "150.171.110.135"
+    },
+    "lemonde.fr": {
+      "mode": "tls-rf"
+    },
+    "*.lemonde.fr": {
+      "mode": "tls-rf"
+    },
+    "libgen.li": {
+      "mode": "tls-rf"
+    },
+    "*.libgen.li": {
+      "mode": "tls-rf"
+    },
+    "library.kiwix.org": {
+      "mode": "tls-rf",
+      "host": "51.159.101.162"
+    },
+    "*.library.kiwix.org": {
+      "mode": "tls-rf",
+      "host": "51.159.101.162"
+    },
+    "linkedin.com": {
+      "mode": "tls-rf"
+    },
+    "*.linkedin.com": {
+      "mode": "tls-rf"
+    },
+    "liquid.ai": {
+      "mode": "direct",
+      "host": "198.202.211.2"
+    },
+    "*.liquid.ai": {
+      "mode": "direct",
+      "host": "198.202.211.2"
+    },
+    "live.com": {
       "mode": "ttl-d"
     },
-    "open.spotify.com": {
-      "host": "2001:67c:2960:6464::9765:c32a",
+    "*.live.com": {
+      "mode": "ttl-d"
+    },
+    "login.live.com": {
+      "mode": "direct",
+      "nat64_prefix": "2001:67c:2960:6464::"
+    },
+    "*.login.live.com": {
+      "mode": "direct",
+      "nat64_prefix": "2001:67c:2960:6464::"
+    },
+    "login.microsoftonline.com": {
+      "mode": "direct",
+      "nat64_prefix": "2001:67c:2960:6464::"
+    },
+    "*.login.microsoftonline.com": {
+      "mode": "direct",
+      "nat64_prefix": "2001:67c:2960:6464::"
+    },
+    "m.me": {
       "mode": "tls-rf"
+    },
+    "*.m.me": {
+      "mode": "tls-rf"
+    },
+    "m365.cloud.microsoft": {
+      "mode": "direct",
+      "nat64_prefix": "2001:67c:2960:6464::"
+    },
+    "*.m365.cloud.microsoft": {
+      "mode": "direct",
+      "nat64_prefix": "2001:67c:2960:6464::"
+    },
+    "marketplace-screenshots.githubusercontent.com": {
+      "mode": "tls-rf",
+      "host": "13.143.65.4"
+    },
+    "*.marketplace-screenshots.githubusercontent.com": {
+      "mode": "tls-rf",
+      "host": "13.143.65.4"
+    },
+    "mastodon.social": {
+      "mode": "tls-rf",
+      "host": "151.101.65.55"
+    },
+    "*.mastodon.social": {
+      "mode": "tls-rf",
+      "host": "151.101.65.55"
+    },
+    "matrix.org": {
+      "mode": "tls-rf"
+    },
+    "*.matrix.org": {
+      "mode": "tls-rf"
+    },
+    "mediawiki.org": {
+      "host": "185.15.58.224"
+    },
+    "*.mediawiki.org": {
+      "host": "185.15.58.224"
+    },
+    "messenger.com": {
+      "mode": "tls-rf"
+    },
+    "*.messenger.com": {
+      "mode": "tls-rf"
+    },
+    "meta.ai": {
+      "mode": "tls-rf",
+      "nat64_prefix": "2001:67c:2960:6464::"
+    },
+    "*.meta.ai": {
+      "mode": "tls-rf",
+      "nat64_prefix": "2001:67c:2960:6464::"
+    },
+    "meta.com": {
+      "mode": "tls-rf"
+    },
+    "*.meta.com": {
+      "mode": "tls-rf"
+    },
+    "microsoft.com": {
+      "mode": "direct"
+    },
+    "*.microsoft.com": {
+      "mode": "direct"
+    },
+    "microsoftonline.com": {
+      "mode": "ttl-d"
+    },
+    "*.microsoftonline.com": {
+      "mode": "ttl-d"
+    },
+    "msn.com": {
+      "mode": "ttl-d"
+    },
+    "*.msn.com": {
+      "mode": "ttl-d"
+    },
+    "nadeko.net": {
+      "mode": "tls-rf"
+    },
+    "*.nadeko.net": {
+      "mode": "tls-rf"
+    },
+    "nav-edge.smartscreen.microsoft.com": {
+      "mode": "block"
+    },
+    "*.nav-edge.smartscreen.microsoft.com": {
+      "mode": "direct",
+      "host": "20.210.53.246"
+    },
+    "nerdvpn.de": {
+      "mode": "tls-rf"
+    },
+    "*.nerdvpn.de": {
+      "mode": "tls-rf"
+    },
+    "netflix.com": {
+      "mode": "tls-rf"
+    },
+    "*.netflix.com": {
+      "mode": "tls-rf"
+    },
+    "news.nextapple.com": {
+      "mode": "tls-rf",
+      "host": "3.164.143.10"
+    },
+    "*.news.nextapple.com": {
+      "mode": "tls-rf",
+      "host": "3.164.143.10"
+    },
+    "news.ycombinator.com": {
+      "mode": "direct",
+      "host": "209.216.230.207"
+    },
+    "*.news.ycombinator.com": {
+      "mode": "direct",
+      "host": "209.216.230.207"
+    },
+    "nextapple.com": {
+      "mode": "tls-rf",
+      "host": "198.49.23.144"
+    },
+    "*.nextapple.com": {
+      "mode": "tls-rf",
+      "host": "198.49.23.144"
+    },
+    "nicovideo.jp": {
+      "mode": "tls-rf"
+    },
+    "*.nicovideo.jp": {
+      "mode": "tls-rf"
+    },
+    "notion.com": {
+      "mode": "tls-rf",
+      "host": "208.103.161.17"
+    },
+    "*.notion.com": {
+      "mode": "tls-rf",
+      "host": "208.103.161.17"
+    },
+    "notion.so": {
+      "mode": "tls-rf",
+      "host": "208.103.161.17"
+    },
+    "*.notion.so": {
+      "mode": "tls-rf",
+      "host": "208.103.161.17"
+    },
+    "npmjs.com": {
+      "mode": "tls-rf"
+    },
+    "*.npmjs.com": {
+      "mode": "tls-rf"
+    },
+    "nyaa.si": {
+      "mode": "tls-rf"
+    },
+    "*.nyaa.si": {
+      "mode": "tls-rf"
+    },
+    "nyt.com": {
+      "host": "199.232.137.164"
+    },
+    "*.nyt.com": {
+      "host": "199.232.137.164"
+    },
+    "nytimes.com": {
+      "host": "199.232.137.164"
+    },
+    "*.nytimes.com": {
+      "host": "199.232.137.164"
+    },
+    "o.pki.goog": {
+      "mode": "raw",
+      "host": "self"
+    },
+    "oauth.secure.pixiv.net": {
+      "host": "210.140.139.152"
+    },
+    "objects-origin.githubusercontent.com": {
+      "host": "140.82.113.22"
+    },
+    "objects.githubusercontent.com": {
+      "mode": "tls-rf",
+      "host": "13.143.65.4"
+    },
+    "*.objects.githubusercontent.com": {
+      "mode": "tls-rf",
+      "host": "13.143.65.4"
+    },
+    "ocsp-certum.com": {
+      "mode": "raw",
+      "host": "self"
+    },
+    "ocsp.comodoca.com": {
+      "mode": "raw",
+      "host": "self"
+    },
+    "ocsp.digicert.cn": {
+      "mode": "raw",
+      "host": "self"
+    },
+    "ocsp.digicert.com": {
+      "mode": "raw",
+      "host": "self"
+    },
+    "ocsp.sectigo.com": {
+      "mode": "raw",
+      "host": "self"
+    },
+    "ocsps.ssl.com": {
+      "mode": "raw",
+      "host": "self"
+    },
+    "octocaptcha.com": {
+      "mode": "tls-rf",
+      "host": "20.27.177.113"
+    },
+    "*.octocaptcha.com": {
+      "mode": "tls-rf",
+      "host": "20.27.177.113"
+    },
+    "oculus.com": {
+      "mode": "tls-rf"
+    },
+    "*.oculus.com": {
+      "mode": "tls-rf"
+    },
+    "office.com": {
+      "mode": "direct"
+    },
+    "*.office.com": {
+      "mode": "direct"
+    },
+    "office.net": {
+      "mode": "ttl-d"
+    },
+    "*.office.net": {
+      "mode": "ttl-d"
+    },
+    "okx.com": {
+      "mode": "tls-rf",
+      "host": "8.212.101.92"
+    },
+    "*.okx.com": {
+      "mode": "tls-rf",
+      "host": "8.212.101.92"
     },
     "onedrive.live.com": {
       "host": "13.107.139.11",
@@ -153,509 +1835,885 @@
       "num_records": 1,
       "num_segs": 3
     },
+    "open.spotify.com": {
+      "host": "2001:67c:2960:6464::9765:c32a",
+      "mode": "tls-rf"
+    },
+    "openai.com": {
+      "mode": "tls-rf",
+      "nat64_prefix": "2001:67c:2960:6464::"
+    },
+    "*.openai.com": {
+      "mode": "tls-rf",
+      "nat64_prefix": "2001:67c:2960:6464::"
+    },
+    "openstreetmap.org": {
+      "mode": "tls-rf"
+    },
+    "*.openstreetmap.org": {
+      "mode": "tls-rf"
+    },
+    "osm.org": {
+      "mode": "tls-rf"
+    },
+    "*.osm.org": {
+      "mode": "tls-rf"
+    },
+    "outlook.com": {
+      "mode": "direct"
+    },
+    "*.outlook.com": {
+      "mode": "direct"
+    },
+    "pages.github.com": {
+      "host": "146.75.48.133"
+    },
+    "pbs.twimg.com": {
+      "host": "172.64.229.211",
+      "mode": "tls-rf"
+    },
+    "pixiv.net": {
+      "host": "210.140.139.152"
+    },
+    "pixiv.pximg.net": {
+      "host": "210.140.139.152"
+    },
+    "platform.twitter.com": {
+      "host": "146.75.120.157"
+    },
+    "playboyplus.com": {
+      "mode": "tls-rf"
+    },
+    "*.playboyplus.com": {
+      "mode": "tls-rf"
+    },
+    "playstation.com": {
+      "mode": "tls-rf"
+    },
+    "*.playstation.com": {
+      "mode": "tls-rf"
+    },
+    "poe.com": {
+      "mode": "tls-rf",
+      "nat64_prefix": "2001:67c:2960:6464::"
+    },
+    "*.poe.com": {
+      "mode": "tls-rf",
+      "nat64_prefix": "2001:67c:2960:6464::"
+    },
+    "pornhub.com": {
+      "mode": "tls-rf",
+      "host": "66.254.114.41"
+    },
+    "*.pornhub.com": {
+      "mode": "tls-rf",
+      "host": "66.254.114.41"
+    },
+    "private-user-images.githubusercontent.com": {
+      "mode": "tls-rf"
+    },
+    "*.private-user-images.githubusercontent.com": {
+      "mode": "tls-rf"
+    },
+    "prod-publishers-content.s3.us-east-1.amazonaws.com": {
+      "mode": "tls-rf"
+    },
+    "*.prod-publishers-content.s3.us-east-1.amazonaws.com": {
+      "mode": "tls-rf"
+    },
+    "proton.me": {
+      "mode": "tls-rf"
+    },
+    "*.proton.me": {
+      "mode": "tls-rf"
+    },
+    "pub.towardsai.net": {
+      "mode": "tls-rf"
+    },
+    "*.pub.towardsai.net": {
+      "mode": "tls-rf"
+    },
+    "public.api.bsky.app": {
+      "mode": "tls-rf"
+    },
+    "*.public.api.bsky.app": {
+      "mode": "tls-rf"
+    },
+    "purr.nytimes.com": {},
+    "pwc.com": {
+      "mode": "tls-rf"
+    },
+    "*.pwc.com": {
+      "mode": "tls-rf"
+    },
+    "pypi.org": {
+      "mode": "tls-rf"
+    },
+    "*.pypi.org": {
+      "mode": "tls-rf"
+    },
+    "quora.com": {
+      "mode": "tls-rf"
+    },
+    "*.quora.com": {
+      "mode": "tls-rf"
+    },
+    "r.bbci.co.uk": {
+      "mode": "tls-rf",
+      "dns_mode": "prefer_ipv4"
+    },
+    "*.r.bbci.co.uk": {
+      "mode": "tls-rf",
+      "dns_mode": "prefer_ipv4"
+    },
+    "r.bing.com": {
+      "mode": "ttl-d"
+    },
+    "raw.githubusercontent.com": {
+      "mode": "tls-rf",
+      "host": "151.101.192.133"
+    },
+    "*.raw.githubusercontent.com": {
+      "mode": "tls-rf",
+      "host": "151.101.192.133"
+    },
+    "realm-a.x.com": {
+      "mode": "tls-rf"
+    },
+    "*.realm-a.x.com": {
+      "mode": "tls-rf"
+    },
+    "realm-b.x.com": {
+      "mode": "tls-rf"
+    },
+    "*.realm-b.x.com": {
+      "mode": "tls-rf"
+    },
+    "redd.it": {
+      "mode": "tls-rf"
+    },
+    "*.redd.it": {
+      "mode": "tls-rf"
+    },
+    "reddit.com": {
+      "mode": "tls-rf"
+    },
+    "*.reddit.com": {
+      "mode": "tls-rf"
+    },
+    "redditmedia.com": {
+      "mode": "tls-rf"
+    },
+    "*.redditmedia.com": {
+      "mode": "tls-rf"
+    },
+    "redditstatic.com": {
+      "mode": "tls-rf"
+    },
+    "*.redditstatic.com": {
+      "mode": "tls-rf"
+    },
+    "redlib.perennialte.ch": {
+      "mode": "tls-rf"
+    },
+    "*.redlib.perennialte.ch": {
+      "mode": "tls-rf"
+    },
+    "registry.hub.docker.com": {
+      "mode": "tls-rf"
+    },
+    "*.registry.hub.docker.com": {
+      "mode": "tls-rf"
+    },
+    "release-assets.githubusercontent.com": {
+      "mode": "tls-rf",
+      "host": "13.143.65.4"
+    },
+    "*.release-assets.githubusercontent.com": {
+      "mode": "tls-rf",
+      "host": "13.143.65.4"
+    },
+    "restofworld.org": {
+      "mode": "tls-rf"
+    },
+    "*.restofworld.org": {
+      "mode": "tls-rf"
+    },
+    "reuters.com": {
+      "mode": "tls-rf"
+    },
+    "*.reuters.com": {
+      "mode": "tls-rf"
+    },
+    "reuters.tv": {
+      "mode": "tls-rf"
+    },
+    "*.reuters.tv": {
+      "mode": "tls-rf"
+    },
+    "roblox.com": {
+      "mode": "tls-rf"
+    },
+    "*.roblox.com": {
+      "mode": "tls-rf"
+    },
+    "rule34.com": {
+      "mode": "tls-rf"
+    },
+    "*.rule34.com": {
+      "mode": "tls-rf"
+    },
+    "rule34video.com": {
+      "mode": "tls-rf",
+      "host": "190.115.31.243"
+    },
+    "*.rule34video.com": {
+      "mode": "tls-rf",
+      "host": "190.115.31.243"
+    },
+    "s.prod.suno.com": {
+      "mode": "direct"
+    },
+    "*.s.prod.suno.com": {
+      "mode": "direct"
+    },
+    "s.pximg.net": {
+      "host": "210.140.139.135"
+    },
+    "safebrowsing.googleapis.com": {
+      "mode": "raw",
+      "host": "self"
+    },
+    "scdn.co": {
+      "mode": "tls-rf"
+    },
+    "*.scdn.co": {
+      "mode": "tls-rf"
+    },
+    "scmp.com": {
+      "mode": "tls-rf"
+    },
+    "*.scmp.com": {
+      "mode": "tls-rf"
+    },
+    "sharepoint.com": {
+      "mode": "direct"
+    },
+    "*.sharepoint.com": {
+      "mode": "direct"
+    },
+    "shutterstock.com": {
+      "mode": "tls-rf"
+    },
+    "*.shutterstock.com": {
+      "mode": "tls-rf"
+    },
+    "signal.org": {
+      "mode": "tls-rf"
+    },
+    "*.signal.org": {
+      "mode": "tls-rf"
+    },
     "skyapi.onedrive.live.com": {
       "host": "13.107.42.12",
       "mode": "tls-rf",
       "num_records": 1,
       "num_segs": 3
     },
-    "*disk.yandex.com": {
-      "host": "87.250.250.50",
-      "mode": "tls-rf",
-      "num_records": 1,
-      "num_segs": 3
+    "skype.com": {
+      "mode": "ttl-d"
     },
-    "*vercel.app": {
+    "*.skype.com": {
+      "mode": "ttl-d"
+    },
+    "slack.com": {
+      "mode": "tls-rf"
+    },
+    "*.slack.com": {
+      "mode": "tls-rf"
+    },
+    "soundcloud.com": {
+      "mode": "tls-rf"
+    },
+    "*.soundcloud.com": {
+      "mode": "tls-rf"
+    },
+    "speedtest.net": {
+      "mode": "direct",
+      "host": "151.101.2.219"
+    },
+    "*.speedtest.net": {
+      "mode": "direct",
+      "host": "151.101.2.219"
+    },
+    "spoti.fi": {
+      "mode": "tls-rf"
+    },
+    "*.spoti.fi": {
+      "mode": "tls-rf"
+    },
+    "spotify.com": {
+      "mode": "tls-rf"
+    },
+    "*.spotify.com": {
+      "mode": "tls-rf"
+    },
+    "spotifycdn.com": {
+      "mode": "tls-rf"
+    },
+    "*.spotifycdn.com": {
+      "mode": "tls-rf"
+    },
+    "st.deviantart.net": {
+      "mode": "tls-rf"
+    },
+    "*.st.deviantart.net": {
+      "mode": "tls-rf"
+    },
+    "stackoverflow.com": {
+      "mode": "tls-rf"
+    },
+    "*.stackoverflow.com": {
+      "mode": "tls-rf"
+    },
+    "static-cdn.nextapple.tw": {
+      "mode": "tls-rf",
+      "host": "3.164.143.10"
+    },
+    "*.static-cdn.nextapple.tw": {
+      "mode": "tls-rf",
+      "host": "3.164.143.10"
+    },
+    "static.files.bbci.co.uk": {
+      "mode": "tls-rf"
+    },
+    "*.static.files.bbci.co.uk": {
+      "mode": "tls-rf"
+    },
+    "static.neon-ssr.dailymotion.com": {
+      "mode": "tls-rf"
+    },
+    "*.static.neon-ssr.dailymotion.com": {
+      "mode": "tls-rf"
+    },
+    "static.nextapple.tw": {
+      "mode": "tls-rf",
+      "host": "3.164.143.10"
+    },
+    "*.static.nextapple.tw": {
+      "mode": "tls-rf",
+      "host": "3.164.143.10"
+    },
+    "static.snapchat.com": {
+      "mode": "tls-rf"
+    },
+    "*.static.snapchat.com": {
+      "mode": "tls-rf"
+    },
+    "steamcommunity.com": {
+      "mode": "tls-rf"
+    },
+    "*.steamcommunity.com": {
+      "mode": "tls-rf"
+    },
+    "store.steampowered.com": {
+      "mode": "tls-rf"
+    },
+    "*.store.steampowered.com": {
+      "mode": "tls-rf"
+    },
+    "story.snapchat.com": {
+      "mode": "tls-rf"
+    },
+    "*.story.snapchat.com": {
+      "mode": "tls-rf"
+    },
+    "strate.office.com": {
+      "mode": "direct",
+      "nat64_prefix": "2001:67c:2960:6464::"
+    },
+    "*.strate.office.com": {
+      "mode": "direct",
+      "nat64_prefix": "2001:67c:2960:6464::"
+    },
+    "substrate.office.com": {
+      "mode": "direct"
+    },
+    "*.substrate.office.com": {
+      "mode": "direct"
+    },
+    "suggest.perplexity.ai": {
+      "mode": "tls-rf"
+    },
+    "*.suggest.perplexity.ai": {
+      "mode": "tls-rf"
+    },
+    "supabase.co": {
+      "mode": "tls-rf",
+      "host": "76.76.21.61"
+    },
+    "*.supabase.co": {
+      "mode": "tls-rf",
+      "host": "76.76.21.61"
+    },
+    "support.microsoft.com": {
+      "mode": "direct"
+    },
+    "*.support.microsoft.com": {
+      "mode": "direct"
+    },
+    "t.me": {
+      "host": "149.154.161.145"
+    },
+    "tch.poe.com": {
+      "mode": "tls-rf"
+    },
+    "*.tch.poe.com": {
+      "mode": "tls-rf"
+    },
+    "telegram.me": {
+      "host": "149.154.161.145"
+    },
+    "*.telegram.me": {
+      "host": "149.154.161.145"
+    },
+    "telegram.org": {
+      "host": "149.154.161.145"
+    },
+    "*.telegram.org": {
+      "host": "149.154.161.145"
+    },
+    "tfbnw.net": {
+      "mode": "tls-rf"
+    },
+    "*.tfbnw.net": {
+      "mode": "tls-rf"
+    },
+    "theguardian.com": {
+      "mode": "tls-rf"
+    },
+    "*.theguardian.com": {
+      "mode": "tls-rf"
+    },
+    "threads.net": {
+      "mode": "tls-rf"
+    },
+    "*.threads.net": {
+      "mode": "tls-rf"
+    },
+    "tiktok.com": {
+      "mode": "tls-rf"
+    },
+    "*.tiktok.com": {
+      "mode": "tls-rf"
+    },
+    "tiktokv.com": {
+      "mode": "tls-rf"
+    },
+    "*.tiktokv.com": {
+      "mode": "tls-rf"
+    },
+    "together.ai": {
+      "mode": "direct",
+      "host": "198.202.211.2"
+    },
+    "*.together.ai": {
+      "mode": "direct",
+      "host": "198.202.211.2"
+    },
+    "tomtunguz.com": {
+      "mode": "direct",
+      "host": "216.24.57.2"
+    },
+    "*.tomtunguz.com": {
+      "mode": "direct",
+      "host": "216.24.57.2"
+    },
+    "torproject.org": {
+      "mode": "tls-rf"
+    },
+    "*.torproject.org": {
+      "mode": "tls-rf"
+    },
+    "translate.goog": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "*.translate.goog": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "ttvnw.net": {
+      "mode": "tls-rf"
+    },
+    "*.ttvnw.net": {
+      "mode": "tls-rf"
+    },
+    "tumblr.com": {
+      "mode": "tls-rf"
+    },
+    "*.tumblr.com": {
+      "mode": "tls-rf"
+    },
+    "twimg.com": {
+      "mode": "tls-rf",
+      "host": "151.101.2.146"
+    },
+    "*.twimg.com": {
+      "mode": "tls-rf",
+      "host": "151.101.2.146"
+    },
+    "twitch.tv": {
+      "mode": "tls-rf"
+    },
+    "*.twitch.tv": {
+      "mode": "tls-rf"
+    },
+    "upld.e-hentai.org": {
+      "mode": "tls-rf",
+      "host": "95.211.208.236"
+    },
+    "*.upld.e-hentai.org": {
+      "mode": "tls-rf",
+      "host": "95.211.208.236"
+    },
+    "upload.e-hentai.org": {
+      "mode": "tls-rf",
+      "host": "95.211.208.236"
+    },
+    "*.upload.e-hentai.org": {
+      "mode": "tls-rf",
+      "host": "95.211.208.236"
+    },
+    "upload.wikimedia.org": {
+      "host": "185.15.58.240"
+    },
+    "uploads.github.com": {
+      "host": "20.207.73.81"
+    },
+    "urbandictionary.com": {
+      "mode": "tls-rf",
+      "host": "138.199.46.68"
+    },
+    "*.urbandictionary.com": {
+      "mode": "tls-rf",
+      "host": "138.199.46.68"
+    },
+    "vercel.app": {
       "host": "64.29.17.1",
       "num_records": 1,
       "num_segs": 4,
       "oob": true
     },
-    "ocsp-certum.com;ocsp.sectigo.com;ocsp.digicert.c(om|n);ocsps.ssl.com;*amazontrust.com;ocsp.comodoca.com;o.pki.goog;safebrowsing.googleapis.com;dl.google.com;chomium.org": {
-      "mode": "raw",
-      "host": "self"
+    "*.vercel.app": {
+      "host": "64.29.17.1",
+      "num_records": 1,
+      "num_segs": 4,
+      "oob": true
     },
-    "imp.pixiv.net;nav-edge.smartscreen.microsoft.com;collector.github.com;*ads.nicovideo.jp;browser.events.data.msn.cn": {
-      "mode": "block"
-    },
-    "pixiv.net;www.pixiv.net;app.pixiv.net;oauth.secure.pixiv.net;pixiv.pximg.net": {
-      "host": "210.140.139.152"
-    },
-    "i.pximg.net;s.pximg.net;img-works.pximg.net": {
-      "host": "210.140.139.135"
-    },
-    "a.pixiv.org;d.pixiv.org": {
-      "host": "210.140.139.183"
-    },
-    "lc-event.pixiv.net": {
-      "host": "210.140.139.185"
-    },
-    "*amazon.co.jp": {
+    "video.bsky.app": {
       "mode": "tls-rf"
     },
-    "*api.bbc.co.uk;*api.bbci.co.uk;*bbci.co.uk;*emp.bbc.co.uk;*r.bbci.co.uk": {
-      "mode": "tls-rf",
-      "dns_mode": "prefer_ipv4"
-    },
-    "*api.bbc.com": {
+    "*.video.bsky.app": {
       "mode": "tls-rf"
     },
-    "*api.e-hentai.org": {
-      "mode": "tls-rf",
-      "host": "5.79.104.110"
+    "video.pscp.tv": {
+      "host": "146.75.34.164"
     },
-    "*audiomack.com": {
+    "video.twimg.com": {
+      "host": "172.64.229.211",
       "mode": "tls-rf"
     },
-    "*docs.github.com;*github.io;*githubassets.com": {
+    "vimeo.com": {
       "mode": "tls-rf"
     },
-    "*ehgt.org;*ehwiki.org": {
+    "*.vimeo.com": {
       "mode": "tls-rf"
     },
-    "*etsy.com": {
-      "mode": "tls-rf"
-    },
-    "*twitch.tv": {
-      "mode": "tls-rf"
-    },
-    "*imgur.com": {
-      "mode": "tls-rf"
-    },
-    "*nyaa.si": {
-      "mode": "tls-rf"
-    },
-    "*okx.com": {
-      "mode": "tls-rf",
-      "host": "8.212.101.92"
-    },
-    "*prod-publishers-content.s3.us-east-1.amazonaws.com": {
-      "mode": "tls-rf"
-    },
-    "*proton.me": {
-      "mode": "tls-rf"
-    },
-    "*quora.com": {
-      "mode": "tls-rf"
-    },
-    "*store.steampowered.com": {
-      "mode": "tls-rf"
-    },
-    "*upld.e-hentai.org;*upload.e-hentai.org": {
-      "mode": "tls-rf",
-      "host": "95.211.208.236"
-    },
-    "*fp.dropbox.com": {
-      "mode": "tls-rf"
-    },
-    "*assets.dropbox.com": {
-      "mode": "tls-rf"
-    },
-    "*external-content.duckduckgo.com": {
-      "mode": "tls-rf"
-    },
-    "*z-lib.sk;*z-library.sk": {
-      "mode": "tls-rf",
-      "host": "94.231.223.5"
-    },
-    "*steamcommunity.com": {
-      "mode": "tls-rf"
-    },
-    "*community.steamstatic.com": {
-      "mode": "tls-rf"
-    },
-    "*huggingface.co": {
-      "mode": "tls-rf"
-    },
-    "*news.ycombinator.com": {
-      "mode": "direct",
-      "host": "209.216.230.207"
-    },
-    "*rule34.com": {
-      "mode": "tls-rf"
-    },
-    "*matrix.org": {
-      "mode": "tls-rf"
-    },
-    "*ichef.bbci.co.uk": {
-      "mode": "tls-rf",
-      "dns_mode": "prefer_ipv4"
-    },
-    "*static.files.bbci.co.uk": {
-      "mode": "tls-rf"
-    },
-    "*dailymotion.com": {
-      "mode": "tls-rf",
-      "host": "195.8.215.137"
-    },
-    "*darioamodei.com;*liquid.ai;*together.ai;*www.upstage.ai": {
-      "mode": "direct",
-      "host": "198.202.211.2"
-    },
-    "*archive.ph;*archive.today": {
-      "mode": "tls-rf",
-      "host": "107.189.8.227"
-    },
-    "*cdn.bsky.app;*events.bsky.app;*public.api.bsky.app;*web-cdn.bsky.app": {
-      "mode": "tls-rf"
-    },
-    "*video.bsky.app": {
-      "mode": "tls-rf"
-    },
-    "*deviantart.com": {
-      "mode": "tls-rf"
-    },
-    "*st.deviantart.net": {
-      "mode": "tls-rf"
-    },
-    "*annas-archive.gd": {
-      "mode": "tls-rf"
-    },
-    "*annas-archive.gl": {
-      "mode": "tls-rf"
-    },
-    "*annas-archive.pk": {
-      "mode": "tls-rf"
-    },
-    "*hitomi.la": {
-      "mode": "tls-rf"
-    },
-    "*dlsite.ne.jp": {
-      "mode": "tls-rf",
-      "host": "210.140.64.86"
-    },
-    "*mastodon.social": {
-      "mode": "tls-rf",
-      "host": "151.101.65.55"
-    },
-    "*files.mastodon.social": {
-      "mode": "tls-rf",
-      "host": "151.101.129.91"
-    },
-    "*yande.re": {
-      "mode": "tls-rf",
-      "host": "198.251.89.183"
-    },
-    "*urbandictionary.com": {
-      "mode": "tls-rf",
-      "host": "138.199.46.68"
-    },
-    "*bgithub.xyz": {
-      "mode": "tls-rf"
-    },
-    "*octocaptcha.com": {
-      "mode": "tls-rf",
-      "host": "20.27.177.113"
-    },
-    "*news.nextapple.com;*static-cdn.nextapple.tw;*static.nextapple.tw": {
-      "mode": "tls-rf",
-      "host": "3.164.143.10"
-    },
-    "*nextapple.com": {
-      "mode": "tls-rf",
-      "host": "198.49.23.144"
-    },
-    "*chat.mistral.ai;*element.io;*i-scmp.com;*playboyplus.com;*scmp.com": {
-      "mode": "tls-rf"
-    },
-    "*discord.gg;*ws.chatgpt.com": {
-      "mode": "tls-rf"
-    },
-    "*realm-a.x.com;*realm-b.x.com": {
-      "mode": "tls-rf"
-    },
-    "*chat-ws.x.com": {
-      "mode": "tls-rf"
-    },
-    "*meta.ai": {
-      "mode": "tls-rf",
-      "nat64_prefix": "2001:67c:2960:6464::"
-    },
-    "*nicovideo.jp": {
-      "mode": "tls-rf"
-    },
-    "*static.neon-ssr.dailymotion.com": {
-      "mode": "tls-rf"
-    },
-    "*aws.duplex.snapchat.com;*static.snapchat.com;*story.snapchat.com": {
-      "mode": "tls-rf"
-    },
-    "*cdn2.suno.ai;*s.prod.suno.com": {
+    "visualstudio.com": {
       "mode": "direct"
     },
-    "*reuters.com;*reuters.tv": {
+    "*.visualstudio.com": {
+      "mode": "direct"
+    },
+    "vrchat.com": {
       "mode": "tls-rf"
     },
-    "*indiatimes.com": {
+    "*.vrchat.com": {
       "mode": "tls-rf"
     },
-    "*lemonde.fr": {
-      "mode": "tls-rf"
-    },
-    "*assets-decodeurs.lemonde.fr": {
-      "mode": "tls-rf"
-    },
-    "*asia.nikkei.com": {
-      "mode": "tls-rf"
-    },
-    "*rule34video.com": {
-      "mode": "tls-rf",
-      "host": "190.115.31.243"
-    },
-    "*archive.li": {
-      "mode": "tls-rf",
-      "host": "103.70.115.11"
-    },
-    "*pwc.com": {
-      "mode": "tls-rf"
-    },
-    "*istockphoto.com": {
-      "mode": "tls-rf"
-    },
-    "*cms-assets.xboxservices.com": {
-      "mode": "direct",
-      "host": "150.171.110.131"
-    },
-    "*deepmind.google": {
-      "mode": "tls-rf",
-      "host": "216.239.32.21"
-    },
-    "*restofworld.org": {
-      "mode": "tls-rf"
-    },
-    "*fastly.restofworld.org": {
-      "mode": "tls-rf"
-    },
-    "*library.kiwix.org": {
-      "mode": "tls-rf",
-      "host": "51.159.101.162"
-    },
-    "*avatars.githubusercontent.com;*camo.githubusercontent.com;*marketplace-screenshots.githubusercontent.com;*objects.githubusercontent.com;*release-assets.githubusercontent.com": {
-      "mode": "tls-rf",
-      "host": "13.143.65.4"
-    },
-    "*private-user-images.githubusercontent.com": {
-      "mode": "tls-rf"
-    },
-    "*raw.githubusercontent.com": {
-      "mode": "tls-rf",
-      "host": "151.101.192.133"
-    },
-    "*emp.bbc.co.uk;*files.bbci.co.uk;*ichef.bbci.co.uk": {
-      "mode": "tls-rf"
-    },
-    "*archive-it.org": {
-      "mode": "tls-rf",
-      "host": "207.241.224.44"
-    },
-    "*speedtest.net": {
-      "mode": "direct",
-      "host": "151.101.2.219"
-    },
-    "*bangumi.tv": {
-      "mode": "tls-rf"
-    },
-    "*kavin.rocks": {
-      "mode": "tls-rf",
-      "host": "76.76.21.21"
-    },
-    "*nadeko.net;*nerdvpn.de;*redlib.perennialte.ch": {
-      "mode": "tls-rf"
-    },
-    "*deepwiki.com": {
-      "mode": "direct",
-      "host": "64.29.17.1"
-    },
-    "*waze.com": {
+    "waze.com": {
       "mode": "tls-rf",
       "host": "130.211.9.172"
     },
-    "*suggest.perplexity.ai": {
-      "mode": "tls-rf"
-    },
-    "*arxiv.org": {
-      "mode": "direct",
-      "host": "151.101.131.42"
-    },
-    "*blog.google": {
+    "*.waze.com": {
       "mode": "tls-rf",
-      "dns_mode": "prefer_ipv6"
+      "host": "130.211.9.172"
     },
-    "*blog.adeelahmad.net;*pub.towardsai.net;*www.huchenfeng.live": {
+    "web-cdn.bsky.app": {
       "mode": "tls-rf"
     },
-    "*libgen.li": {
+    "*.web-cdn.bsky.app": {
       "mode": "tls-rf"
     },
-    "*tomtunguz.com": {
-      "mode": "direct",
-      "host": "216.24.57.2"
+    "web.archive.org": {
+      "host": "207.241.237.3"
     },
-    "*clients6.google.com": {
-      "mode": "tls-rf",
-      "host": "47.102.115.14"
+    "whatsapp-cdn.net": {
+      "mode": "tls-rf"
     },
-    "*yastatic.net": {
-      "mode": "direct",
-      "dns_mode": "prefer_ipv6"
+    "*.whatsapp-cdn.net": {
+      "mode": "tls-rf"
     },
-    "*bitbucket.org": {
+    "whatsapp.com": {
+      "mode": "tls-rf"
+    },
+    "*.whatsapp.com": {
+      "mode": "tls-rf"
+    },
+    "whatsapp.net": {
+      "mode": "tls-rf"
+    },
+    "*.whatsapp.net": {
+      "mode": "tls-rf"
+    },
+    "wikibooks.org": {
+      "host": "185.15.58.224"
+    },
+    "*.wikibooks.org": {
+      "host": "185.15.58.224"
+    },
+    "wikidata.org": {
+      "host": "185.15.58.224"
+    },
+    "*.wikidata.org": {
+      "host": "185.15.58.224"
+    },
+    "wikifunctions.org": {
+      "host": "185.15.58.224"
+    },
+    "*.wikifunctions.org": {
+      "host": "185.15.58.224"
+    },
+    "wikimedia.org": {
+      "host": "185.15.58.224"
+    },
+    "*.wikimedia.org": {
+      "host": "185.15.58.224"
+    },
+    "wikinews.org": {
+      "host": "185.15.58.224"
+    },
+    "*.wikinews.org": {
+      "host": "185.15.58.224"
+    },
+    "wikipedia.org": {
+      "host": "185.15.58.224"
+    },
+    "*.wikipedia.org": {
+      "host": "185.15.58.224"
+    },
+    "wikiquote.org": {
+      "host": "185.15.58.224"
+    },
+    "*.wikiquote.org": {
+      "host": "185.15.58.224"
+    },
+    "wikisource.org": {
+      "host": "185.15.58.224"
+    },
+    "*.wikisource.org": {
+      "host": "185.15.58.224"
+    },
+    "wikiversity.org": {
+      "host": "185.15.58.224"
+    },
+    "*.wikiversity.org": {
+      "host": "185.15.58.224"
+    },
+    "wikivoyage.org": {
+      "host": "185.15.58.224"
+    },
+    "*.wikivoyage.org": {
+      "host": "185.15.58.224"
+    },
+    "wiktionary.org": {
+      "host": "185.15.58.224"
+    },
+    "*.wiktionary.org": {
+      "host": "185.15.58.224"
+    },
+    "withgoogle.com": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "*.withgoogle.com": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "ws.chatgpt.com": {
+      "mode": "tls-rf"
+    },
+    "*.ws.chatgpt.com": {
+      "mode": "tls-rf"
+    },
+    "wsj.com": {
+      "mode": "tls-rf"
+    },
+    "*.wsj.com": {
+      "mode": "tls-rf"
+    },
+    "wsj.net": {
+      "mode": "tls-rf"
+    },
+    "*.wsj.net": {
+      "mode": "tls-rf"
+    },
+    "www.archive.org": {
+      "host": "207.241.225.120"
+    },
+    "www.huchenfeng.live": {
+      "mode": "tls-rf"
+    },
+    "*.www.huchenfeng.live": {
+      "mode": "tls-rf"
+    },
+    "www.microsoft.com": {
       "mode": "direct"
     },
-    "*learn-video.azurefd.net": {
-      "mode": "direct",
-      "host": "150.171.110.135"
+    "*.www.microsoft.com": {
+      "mode": "direct"
     },
-    "*arena.ai;*character.ai;*chatgpt.com;*claude.ai;*grok.com;*openai.com;*poe.com;*x.ai": {
+    "www.office.com": {
+      "mode": "direct"
+    },
+    "*.www.office.com": {
+      "mode": "direct"
+    },
+    "www.outlook.com": {
+      "mode": "direct"
+    },
+    "*.www.outlook.com": {
+      "mode": "direct"
+    },
+    "www.pixiv.net": {
+      "host": "210.140.139.152"
+    },
+    "www.upstage.ai": {
+      "mode": "direct",
+      "host": "198.202.211.2"
+    },
+    "*.www.upstage.ai": {
+      "mode": "direct",
+      "host": "198.202.211.2"
+    },
+    "x.ai": {
       "mode": "tls-rf",
       "nat64_prefix": "2001:67c:2960:6464::"
     },
-    "*admin.microsoft.com;*bingapis.com;*login.live.com;*login.microsoftonline.com;*m365.cloud.microsoft;*strate.office.com": {
-      "mode": "direct",
+    "*.x.ai": {
+      "mode": "tls-rf",
       "nat64_prefix": "2001:67c:2960:6464::"
     },
-    "*tch.poe.com": {
-      "mode": "tls-rf"
-    },
-    "*cdn.openai.com;*go.trouter.skype.com;*substrate.office.com": {
-      "mode": "tls-rf"
-    },
-    "*bing.com": {
-      "mode": "direct",
-      "host": "150.171.28.10"
-    },
-    "*office.com;*outlook.com;*sharepoint.com;*substrate.office.com;*www.office.com;*www.outlook.com": {
-      "mode": "direct"
-    },
-    "*go.microsoft.com;*microsoft.com;*support.microsoft.com;*visualstudio.com;*www.microsoft.com": {
-      "mode": "direct"
-    },
-    "*nav-edge.smartscreen.microsoft.com": {
-      "mode": "direct",
-      "host": "20.210.53.246"
-    },
-    "*vrchat.com": {
-      "mode": "tls-rf"
-    },
-    "*docker.io;*registry.hub.docker.com": {
-      "mode": "tls-rf"
-    },
-    "*twimg.com;*x.com": {
+    "x.com": {
       "mode": "tls-rf",
       "host": "151.101.2.146"
     },
-    "*abs.twimg.com": {
-      "mode": "tls-rf"
-    },
-    "*f-droid.org": {
+    "*.x.com": {
       "mode": "tls-rf",
-      "host": "37.218.243.72"
+      "host": "151.101.2.146"
     },
-    "*forum.f-droid.org": {
+    "xbox.com": {
+      "mode": "tls-rf"
+    },
+    "*.xbox.com": {
+      "mode": "tls-rf"
+    },
+    "xwfpeb16ii.cloudflare-gateway.com": {
+      "host": "cdn.rpnet.cc"
+    },
+    "yande.re": {
       "mode": "tls-rf",
-      "host": "37.218.242.53"
+      "host": "198.251.89.183"
     },
-    "*redd.it;*reddit.com;*redditmedia.com;*redditstatic.com": {
-      "mode": "tls-rf"
-    },
-    "*pornhub.com": {
+    "*.yande.re": {
       "mode": "tls-rf",
-      "host": "66.254.114.41"
+      "host": "198.251.89.183"
     },
-    "*.gov;*.icu": {
-      "mode": "tls-rf"
+    "yastatic.net": {
+      "mode": "direct",
+      "dns_mode": "prefer_ipv6"
     },
-    "*spotify.com;*scdn.co;*spotifycdn.com;*spoti.fi": {
-      "mode": "tls-rf"
+    "*.yastatic.net": {
+      "mode": "direct",
+      "dns_mode": "prefer_ipv6"
     },
-    "*supabase.co": {
+    "youtu.be": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "*.youtu.be": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "youtube-nocookie.com": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "*.youtube-nocookie.com": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "youtube.com": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "*.youtube.com": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "*.ytimg.com": {
+      "host": "8.137.102.117",
+      "tls13_only": true,
+      "http_status": 302
+    },
+    "z-lib.sk": {
       "mode": "tls-rf",
-      "host": "76.76.21.61"
+      "host": "94.231.223.5"
     },
-    "*challenges.cloudflare.com": {
-      "mode": "direct"
-    },
-    "*openstreetmap.org;*osm.org": {
-      "mode": "tls-rf"
-    },
-    "*jtvnw.net;*ttvnw.net": {
-      "mode": "tls-rf"
-    },
-    "*signal.org": {
-      "mode": "tls-rf"
-    },
-    "*bloomberg.com": {
-      "mode": "tls-rf"
-    },
-    "*vimeo.com": {
-      "mode": "tls-rf"
-    },
-    "*bandcamp.com": {
-      "mode": "tls-rf"
-    },
-    "*theguardian.com": {
-      "mode": "tls-rf"
-    },
-    "*tumblr.com": {
-      "mode": "tls-rf"
-    },
-    "*soundcloud.com": {
-      "mode": "tls-rf"
-    },
-    "*pypi.org": {
-      "mode": "tls-rf"
-    },
-    "*anthropic.com": {
-      "mode": "tls-rf"
-    },
-    "*linkedin.com": {
-      "mode": "tls-rf"
-    },
-    "*npmjs.com": {
-      "mode": "tls-rf"
-    },
-    "*gitlab.com": {
-      "mode": "tls-rf"
-    },
-    "*netflix.com": {
-      "mode": "tls-rf"
-    },
-    "*notion.so;*notion.com": {
+    "*.z-lib.sk": {
       "mode": "tls-rf",
-      "host": "208.103.161.17"
+      "host": "94.231.223.5"
     },
-    "*roblox.com": {
+    "z-library.sk": {
+      "mode": "tls-rf",
+      "host": "94.231.223.5"
+    },
+    "*.z-library.sk": {
+      "mode": "tls-rf",
+      "host": "94.231.223.5"
+    },
+    "zoom.us": {
       "mode": "tls-rf"
     },
-    "*stackoverflow.com": {
+    "*.zoom.us": {
       "mode": "tls-rf"
     },
-    "*epicgames.com": {
-      "mode": "tls-rf"
+    "zws5-1.web.telegram.org": {
+      "host": "149.154.170.200"
     },
-    "*slack.com": {
-      "mode": "tls-rf"
-    },
-    "*xbox.com": {
-      "mode": "tls-rf"
-    },
-    "*playstation.com": {
-      "mode": "tls-rf"
-    },
-    "*zoom.us": {
-      "mode": "tls-rf"
-    },
-    "*tiktok.com;*tiktokv.com": {
-      "mode": "tls-rf"
-    },
-    "*wsj.com;*wsj.net": {
-      "mode": "tls-rf"
-    },
-    "*torproject.org": {
-      "mode": "tls-rf"
-    },
-    "*shutterstock.com": {
-      "mode": "tls-rf"
+    "zws5.web.telegram.org": {
+      "host": "149.154.170.200"
     }
   }
 }

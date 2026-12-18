@@ -3,6 +3,7 @@ package core
 import (
 	"encoding/json"
 	"os"
+	"sort"
 	"strings"
 
 	"github.com/lzpls/enimul/internal/addrtrie"
@@ -74,11 +75,52 @@ func LoadConfig(filePath string) (string, string, error) {
 	}
 
 	domainMatcher = addrtrie.NewDomainMatcher[*Policy]()
+	type entry struct {
+		pattern, source string
+		policy          Policy
+	}
+	var entries []entry
 	for patterns, policy := range conf.DomainPolicies {
 		for elem := range strings.SplitSeq(patterns, ";") {
 			for _, pattern := range expandPattern(elem) {
-				domainMatcher.Add(pattern, &policy)
+				entries = append(entries, entry{pattern, patterns, policy})
 			}
+		}
+	}
+	// Lower priority inserts first; exact patterns win shared exact slots.
+	sort.Slice(entries, func(i, j int) bool {
+		a, b := entries[i], entries[j]
+		ra, rb := !strings.HasPrefix(a.pattern, "*"), !strings.HasPrefix(b.pattern, "*")
+		if ra != rb {
+			return !ra
+		}
+		if len(a.pattern) != len(b.pattern) {
+			return len(a.pattern) < len(b.pattern)
+		}
+		if a.pattern != b.pattern {
+			return a.pattern < b.pattern
+		}
+		return a.source < b.source
+	})
+	slots := make(map[string]string)
+	for _, e := range entries {
+		name := strings.TrimPrefix(strings.TrimPrefix(e.pattern, "*"), ".")
+		kinds := []string{"exact"}
+		if strings.HasPrefix(e.pattern, "*.") {
+			kinds = []string{"wild"}
+		} else if strings.HasPrefix(e.pattern, "*") {
+			kinds = []string{"exact", "wild"}
+		}
+		for _, kind := range kinds {
+			slot := kind + ":" + name
+			if old, ok := slots[slot]; ok {
+				newLogger("[config] ").Warn("domain slot conflict ", slot, ": ", old, " overwritten by ", e.source)
+			}
+			slots[slot] = e.source
+		}
+		policy := e.policy
+		if err := domainMatcher.Add(e.pattern, &policy); err != nil {
+			return "", "", err
 		}
 	}
 

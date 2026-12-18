@@ -3,17 +3,33 @@ package core
 import (
 	"fmt"
 	"net"
+	"net/netip"
 	"strings"
 
 	E "github.com/lzpls/enimul/internal/errors"
 	"github.com/lzpls/enimul/internal/log"
 )
 
-//
-func mapNAT64Addr(ipStr string, prefix string) (string, bool) {
+// parseNAT64Prefix validates the /96 layout required by mapNAT64Addr.
+func parseNAT64Prefix(prefix string) (netip.Prefix, error) {
 	prefix = strings.TrimSpace(prefix)
-	if prefix == "" {
+	if !strings.Contains(prefix, "/") {
+		prefix += "/96"
+	}
+	p, err := netip.ParsePrefix(prefix)
+	if err != nil || !p.Addr().Is6() || p.Addr().Is4In6() || p.Bits() != 96 || p != p.Masked() {
+		return netip.Prefix{}, fmt.Errorf("invalid NAT64 /96 prefix %q", prefix)
+	}
+	return p, nil
+}
+
+func mapNAT64Addr(ipStr string, prefix string) (string, bool) {
+	if strings.TrimSpace(prefix) == "" {
 		return ipStr, true
+	}
+	p, err := parseNAT64Prefix(prefix)
+	if err != nil {
+		return ipStr, false
 	}
 	parsedIP := net.ParseIP(ipStr)
 	if parsedIP == nil {
@@ -23,24 +39,9 @@ func mapNAT64Addr(ipStr string, prefix string) (string, bool) {
 	if ipv4 == nil {
 		return ipStr, false
 	}
-
-	var prefixIP net.IP
-	if strings.Contains(prefix, "/") {
-		_, ipnet, err := net.ParseCIDR(prefix)
-		if err == nil && ipnet != nil {
-			prefixIP = ipnet.IP
-		}
-	} else {
-		prefixIP = net.ParseIP(prefix)
-	}
-
-	if prefixIP == nil || len(prefixIP) != 16 {
-		return ipStr, true
-	}
-	mappedIP := make(net.IP, 16)
-	copy(mappedIP, prefixIP[:12])
-	copy(mappedIP[12:], ipv4)
-	return mappedIP.String(), true
+	mapped := p.Addr().As16()
+	copy(mapped[12:], ipv4)
+	return netip.AddrFrom16(mapped).String(), true
 }
 
 func isNAT64Enabled(p *Policy) bool {

@@ -267,6 +267,9 @@ func (p *Policy) UnmarshalJSON(data []byte) error {
 		if prefix == "\x00" || prefix == "" || prefix == "off" {
 			p.Nat64Prefix = ""
 		} else {
+			if _, err := parseNAT64Prefix(prefix); err != nil {
+				return err
+			}
 			p.Nat64Prefix = prefix
 		}
 	}

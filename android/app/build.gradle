@@ -59,7 +59,7 @@ android {
     }
 
     defaultConfig {
-        applicationId "com.moi.lumine"
+        applicationId "com.moi.lumine.custom"
         minSdk 24
         targetSdk 36
         versionCode 903
